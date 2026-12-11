@@ -4,6 +4,7 @@ Public project guides and development notes, built with Hugo and published to [G
 
 ## Selected work
 
+- [gpu-serving-lab](https://github.com/swlee3306/gpu-serving-lab): GPU serving infrastructure, failure recovery, and multi-tenant performance experiments.
 - [infra-orch-studio](https://github.com/swlee3306/infra-orch-studio): infrastructure orchestration.
 - [network-collector](https://github.com/swlee3306/network-collector): OpenStack collection and APIs.
 - [gitlab-mr-review-automation](https://github.com/swlee3306/gitlab-mr-review-automation): read-only input and review workflow safeguards.
